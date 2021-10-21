@@ -1,0 +1,50 @@
+# Local tooling and generated output
+.DS_Store
+.idea/
+.vscode/
+*.iml
+/.claude/settings.local.json
+*.class
+*.log
+node_modules/
+.next/
+out/
+dist/
+target/
+coverage/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Local configuration and data
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.p12
+*.pem
+*.key
+/release-local/
+/easypan/backend/local-data/
+/easypan/backend/src/main/resources/application.properties
+/easypan/backend/src/main/resources/rebel.xml
+/easypan/backend/easypan.sql
+
+# Original notes and storefront assets retained locally
+local-notes/
+*.docx
+/shopnest/src/
+
+# Historical deployment and load-test material
+/ai-chat/web/.github/
+/ai-chat/web/Dockerfile
+/ai-chat/web/.dockerignore
+/ai-chat/web/locustfile.py
