@@ -8,7 +8,7 @@ These are my notes and examples from learning to program: how to represent data 
 | --- | --- | --- |
 | [`c-basics/`](c-basics/README.md) | Conditionals, loops, arrays, functions, pointers, and structs | One standalone C++ example per topic |
 | [`java-practice/`](java-practice/README.md) | Command-line arguments, classes and objects, collections, exceptions, file I/O, Swing, and threads | [Sum command-line arguments](java-practice/command-line-arguments/SumOfArgs.java), or browse the [Java topic index](java-practice/README.md) |
-| [`java-web/`](java-web/README.md) | Storefront workflows, chunked file uploads, and streaming chat | [Java Web project index](java-web/README.md) |
+| [`java-web/`](java-web/README.md) | Chunked file uploads and streaming chat | [Java Web project index](java-web/README.md) |
 
 For a quick example, [run the Java command-line sum](java-practice/README.md#run-a-small-example).
 

@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [`c-basics/`](c-basics/README.zh-CN.md) | 分支、循环、数组、函数、指针和结构体 | 每个知识点有一个可独立编译的 C++ 示例 |
 | [`java-practice/`](java-practice/README.zh-CN.md) | 命令行参数、类与对象、集合、异常、文件读写、Swing 和多线程 | [命令行求和](java-practice/command-line-arguments/SumOfArgs.java)，或从 [Java 知识点索引](java-practice/README.zh-CN.md)挑一个主题 |
-| [`java-web/`](java-web/README.zh-CN.md) | 电商流程、文件分片上传和流式聊天 | [Java Web 项目索引](java-web/README.zh-CN.md) |
+| [`java-web/`](java-web/README.zh-CN.md) | 文件分片上传和流式聊天 | [Java Web 项目索引](java-web/README.zh-CN.md) |
 
 如果只想先跑一个短例子，可以从 [Java 命令行求和](java-practice/README.zh-CN.md#先跑一个小程序) 开始。
 

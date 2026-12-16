@@ -38,10 +38,9 @@ cypress/downloads/
 /java-web/easypan/backend/src/main/resources/rebel.xml
 /java-web/easypan/backend/easypan.sql
 
-# Original notes and storefront assets retained locally
+# Original notes retained locally
 local-notes/
 *.docx
-/java-web/shopnest/src/
 
 # Historical deployment and load-test material
 /java-web/ai-chat/web/.github/
