@@ -11,10 +11,10 @@
 
 ## 本地运行
 
-需要 Node.js、npm 和 SQLite 命令行工具。以下命令从仓库根目录开始，之后所有 npm 命令都在 `ai-chat/web/` 执行：
+需要 Node.js、npm 和 SQLite 命令行工具。以下命令从仓库根目录开始，之后所有 npm 命令都在 `java-web/ai-chat/web/` 执行：
 
 ```sh
-cd ai-chat/web
+cd java-web/ai-chat/web
 npm install
 if [ ! -e assets/web.db ]; then
   sqlite3 -bail assets/web.db < db/schema.sql

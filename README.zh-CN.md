@@ -8,11 +8,9 @@
 | --- | --- | --- |
 | [`c-basics/`](c-basics/README.zh-CN.md) | 分支、循环、数组、函数、指针和结构体 | 每个知识点有一个可独立编译的 C++ 示例 |
 | [`java-practice/`](java-practice/README.zh-CN.md) | 命令行参数、类与对象、集合、异常、文件读写、Swing 和多线程 | [命令行求和](java-practice/command-line-arguments/SumOfArgs.java)，或从 [Java 知识点索引](java-practice/README.zh-CN.md)挑一个主题 |
-| [`shopnest/`](shopnest/README.zh-CN.md) | 理解商品、购物车和订单之间的数据流 | 电商流程笔记；原始资源只在本地保留 |
-| [`easypan/`](easypan/README.zh-CN.md) | 理解大文件怎样分片上传，以及文件与元数据怎样分开存储 | [前端上传组件](easypan/frontend/src/views/main/Uploader.vue)和[后端文件服务](easypan/backend/src/main/java/com/easypan/service/impl/FileInfoServiceImpl.java) |
-| [`ai-chat/`](ai-chat/README.zh-CN.md) | 理解流式回复、会话历史和登录测试 | [聊天页面](ai-chat/web/app/chat/page.tsx)和[流式 API](ai-chat/web/app/api/protected/chat/route.ts) |
+| [`java-web/`](java-web/README.zh-CN.md) | 电商流程、文件分片上传和流式聊天 | [Java Web 项目索引](java-web/README.zh-CN.md) |
 
-如果只想先跑一个短例子，可以从 [Java 命令行求和](java-practice/README.zh-CN.md#先跑一个小程序) 开始。EasyPan 和 AI 聊天各有自己的本地启动说明。
+如果只想先跑一个短例子，可以从 [Java 命令行求和](java-practice/README.zh-CN.md#先跑一个小程序) 开始。
 
 ## 学习路线
 

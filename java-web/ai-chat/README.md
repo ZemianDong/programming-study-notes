@@ -11,10 +11,10 @@ Practice streaming replies, conversation history, and login with Next.js, React,
 
 ## Run locally
 
-You need Node.js, npm, and the SQLite command-line tool. Start at the repository root, then run all npm commands inside `ai-chat/web/`:
+You need Node.js, npm, and the SQLite command-line tool. Start at the repository root, then run all npm commands inside `java-web/ai-chat/web/`:
 
 ```sh
-cd ai-chat/web
+cd java-web/ai-chat/web
 npm install
 if [ ! -e assets/web.db ]; then
   sqlite3 -bail assets/web.db < db/schema.sql

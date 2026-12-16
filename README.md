@@ -8,11 +8,9 @@ These are my notes and examples from learning to program: how to represent data 
 | --- | --- | --- |
 | [`c-basics/`](c-basics/README.md) | Conditionals, loops, arrays, functions, pointers, and structs | One standalone C++ example per topic |
 | [`java-practice/`](java-practice/README.md) | Command-line arguments, classes and objects, collections, exceptions, file I/O, Swing, and threads | [Sum command-line arguments](java-practice/command-line-arguments/SumOfArgs.java), or browse the [Java topic index](java-practice/README.md) |
-| [`shopnest/`](shopnest/README.md) | How data moves between products, shopping carts, and orders | Notes on the storefront workflow; original assets are kept locally |
-| [`easypan/`](easypan/README.md) | How to upload large files in chunks and store file contents separately from metadata | The [upload component](easypan/frontend/src/views/main/Uploader.vue) and [backend file service](easypan/backend/src/main/java/com/easypan/service/impl/FileInfoServiceImpl.java) |
-| [`ai-chat/`](ai-chat/README.md) | Streaming replies, conversation history, and login tests | The [chat page](ai-chat/web/app/chat/page.tsx) and [streaming API](ai-chat/web/app/api/protected/chat/route.ts) |
+| [`java-web/`](java-web/README.md) | Storefront workflows, chunked file uploads, and streaming chat | [Java Web project index](java-web/README.md) |
 
-For a quick example, [run the Java command-line sum](java-practice/README.md#run-a-small-example). EasyPan and AI Chat have their own local setup instructions.
+For a quick example, [run the Java command-line sum](java-practice/README.md#run-a-small-example).
 
 ## Learning path
 

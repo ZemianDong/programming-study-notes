@@ -33,18 +33,18 @@ cypress/downloads/
 *.pem
 *.key
 /release-local/
-/easypan/backend/local-data/
-/easypan/backend/src/main/resources/application.properties
-/easypan/backend/src/main/resources/rebel.xml
-/easypan/backend/easypan.sql
+/java-web/easypan/backend/local-data/
+/java-web/easypan/backend/src/main/resources/application.properties
+/java-web/easypan/backend/src/main/resources/rebel.xml
+/java-web/easypan/backend/easypan.sql
 
 # Original notes and storefront assets retained locally
 local-notes/
 *.docx
-/shopnest/src/
+/java-web/shopnest/src/
 
 # Historical deployment and load-test material
-/ai-chat/web/.github/
-/ai-chat/web/Dockerfile
-/ai-chat/web/.dockerignore
-/ai-chat/web/locustfile.py
+/java-web/ai-chat/web/.github/
+/java-web/ai-chat/web/Dockerfile
+/java-web/ai-chat/web/.dockerignore
+/java-web/ai-chat/web/locustfile.py
