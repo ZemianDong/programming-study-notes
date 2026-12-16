@@ -12,8 +12,14 @@ These are my notes and examples from learning to program: how to represent data 
 
 For a quick example, [run the Java command-line sum](java-practice/README.md#run-a-small-example).
 
-## Learning path
+## Learning path from basics to projects
 
-The intended order is C fundamentals, Java, Python, then web development. C, Java, and web examples are already in this archive; Python is a planned addition. Data structures, databases, and operating systems can be studied alongside the exercises that use them. This is a study sequence, not a record of when each exercise was completed.
+This is a record of how I'm learning to program as a secondary school student. I've kept the code and notes from each stage so I can trace how I went from running a small program to understanding how a browser and a server work together.
+
+1. **Get comfortable writing small programs.** Start with conditionals, loops, and arrays in [C/C++ fundamentals](c-basics/README.md), then use functions to break up a problem and pointers and structs to work with data.
+2. **Build a program that manages and saves data.** In the [Java exercises](java-practice/README.md), go from adding numbers on the command line to building a personal organizer with objects, file I/O, and a Swing interface.
+3. **Connect the browser to a server.** In the [Java Web projects](java-web/README.md), use EasyPan to see how large files are uploaded in chunks and AI Chat to see how replies are displayed as they stream in.
+
+These stages are ordered by difficulty. Python exercises are planned. I'll keep exploring data structures, databases, and operating systems as they come up in the projects.
 
 This repository contains source code and study notes. Original materials in `local-notes/`, as well as databases, runtime settings, and build output, are kept out of the public repository.
